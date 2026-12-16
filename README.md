@@ -11,7 +11,7 @@ A Streamlit demo application that uses a local `medgemma2` model via Ollama to t
 - `sample_images/` — Sample Chest X-ray and ECG images for quick testing.
 - `requirements.txt` — Python dependencies.
 
-## Prerequisites
+## Prerequisites:
 
 - Python 3.10+
 - [Ollama](https://ollama.com/) installed and running locally with the `medgemma2` model available:
