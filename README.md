@@ -22,6 +22,9 @@ A Streamlit demo application that uses a local `medgemma2` model via Ollama to t
 ## Setup & Run
 
 ```bash
+git clone https://github.com/Shantanu-0101/MedGemma_Demo.git
+cd MedGemma_Demo
+
 python -m venv .venv
 # Windows PowerShell:
 .venv\Scripts\Activate.ps1
@@ -32,4 +35,9 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Upload an image from `sample_images/` (or your own `.jpg`, `.jpeg`, or `.png`), select the image type, and click **Run Triage**.
+## Usage
+
+1. Select the image type (**Chest X-ray** or **12-Lead ECG**).
+2. Upload an image from `sample_images/` (or your own `.jpg`, `.jpeg`, or `.png`).
+3. Click **Run Triage** to view the classification (`EMERGENCY`, `URGENT`, or `ROUTINE`) and download the logged `results.csv`.
+
